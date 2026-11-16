@@ -297,7 +297,7 @@ h2 span {
   gap: 22px;
 }
 
-.skill > div:first-child {
+.skill>div:first-child {
   display: flex;
   justify-content: space-between;
   gap: 20px;
@@ -378,7 +378,7 @@ h2 span {
   box-shadow: 0 0 0 5px #16170b;
 }
 
-.timeline article > span {
+.timeline article>span {
   font: 600 11px "JetBrains Mono";
   color: var(--accent);
 }
@@ -697,11 +697,9 @@ p {
   border: 1px solid var(--line);
   border-radius: 16px;
 
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.025),
-    rgba(255, 255, 255, 0.01)
-  );
+  background: linear-gradient(180deg,
+      rgba(255, 255, 255, 0.025),
+      rgba(255, 255, 255, 0.01));
 
   box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
 

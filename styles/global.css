@@ -412,6 +412,16 @@ h2 span {
   text-align: justify;
 }
 
+.reflection a {
+  text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.reflection a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 .reflection-text {
   text-align: justify;
 }
